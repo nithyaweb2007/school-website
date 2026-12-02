@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NWC School</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="crest" viewBox="0 0 100 120"><path d="M50 4 92 18v44c0 26-19 44-42 54C27 106 8 88 8 62V18z" fill="#0b1f3d" stroke="#ffc83d" stroke-width="5"/><path d="M50 16 80 26v36c0 19-13 33-30 41-17-8-30-22-30-41V26z" fill="none" stroke="#ffe08a" stroke-width="2"/><path d="M28 62V38l22 24V38M50 62V38M50 62l22-24v24" fill="none" stroke="#ffc83d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 80h40M36 90h28" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="22" r="3.5" fill="#fff2b0"/></symbol></defs></svg>
+
+<nav>
+<a href="#top" class="logo" aria-label="NWC School home"><svg class="crest" width="40" height="48"><use href="#crest"/></svg><span><b>NWC</b><small>SCHOOL</small></span></a>
+<ul><li><a href="#day">Our Day</a></li><li><a href="#life">Campus Life</a></li><li><a href="#wins">Achievements</a></li><li><a href="#toppers">Toppers</a></li><li><a href="#admit">Admissions</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="#admit">Apply now</a>
+</nav>
+
+<header class="hero" id="top">
+<video id="vid" muted loop playsinline preload="none" poster="" hidden></video>
+<div class="slide on" style="background:linear-gradient(135deg,#14305c,#2d6a9f 50%,#ffc83d)"></div>
+<div class="slide" style="background:linear-gradient(135deg,#8c1c2b,#14305c 60%,#2d6a9f)"></div>
+<div class="slide" style="background:linear-gradient(135deg,#0b1f3d,#1f7a5c 70%,#ffe08a)"></div>
+<div class="slide" style="background:linear-gradient(135deg,#3a1f6b,#14305c 55%,#ffc83d)"></div>
+<div class="in">
+<!-- Logo video: put your file name in src of #lvid, e.g. src="logo-loop.mp4" -->
+<div class="brand"><div class="stage"><video id="lvid" muted loop playsinline hidden></video><canvas id="cv" width="300" height="300"></canvas><svg class="crest big" viewBox="0 0 100 120"><use href="#crest"/></svg></div>
+<div class="wm">NWC SCHOOL</div></div>
+<h1>Where every child <em>shines</em> bright</h1>
+<p>NWC School brings together strong academics, sports, arts and values in a caring campus. Come and see a day in our school.</p>
+<div class="cta"><a class="btn" href="#admit">Book a visit</a><a class="btn ghost" href="#life">See campus life</a></div>
+</div>
+<div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+</header>
+
+<div class="stats"><div class="wrap">
+<div><b data-n="25">0</b>Years of excellence</div><div><b data-n="1200">0</b>Students</div><div><b data-n="60">0</b>Teachers</div><div><b data-n="98">0</b>% Pass results</div>
+</div></div>
+
+<section id="day" class="dy"><div class="stk"><div class="sky" id="sky"></div><div class="sun" id="sun"></div>
+<svg class="hz" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b1f3d" d="M0,120V100H200V80H250V66H400V50H460V24L500,0L540,24V50H600V66H750V80H800V100H1000V120Z"/></svg>
+<div class="cont"><h2>A day at NWC School</h2><div id="swp" class="go"><div class="tm" id="tm">8:30</div><h3 class="ti" id="ti">Morning assembly</h3><p class="de" id="de">Prayer, thought of the day and a proud start together.</p></div><p class="hint">Scroll down to move through the day</p></div>
+<div class="prog" id="pg"></div></div></section>
+
+<div class="run" id="life">
+<h2>Life on our campus</h2><p class="sub">Our campus keeps turning. Hover to pause.</p>
+<div class="stagec"><div class="ring" id="ring"></div></div>
+</div>
+
+<section id="wins" class="win"><div class="wrap">
+<h2>Achievements we are proud of</h2><p class="sub">Our students shine in studies, sports and the arts. Tap a panel to explore.</p>
+<div class="acc" id="acc">
+<div class="pn on" tabindex="0" style="--c1:#ffc83d;--c2:#8c1c2b"><span class="n">95%+</span><h3>Board toppers</h3><p>Students scoring above 95% in board exams every year.</p></div>
+<div class="pn" tabindex="0" style="--c1:#35e07a;--c2:#14305c"><span class="n">100+</span><h3>Sports champions</h3><p>District and state medals in athletics and team games.</p></div>
+<div class="pn" tabindex="0" style="--c1:#5aa9ff;--c2:#3a1f6b"><span class="n">50+</span><h3>Science and robotics</h3><p>Prize-winning projects at inter-school fairs.</p></div>
+<div class="pn" tabindex="0" style="--c1:#ff7ab6;--c2:#c2570c"><span class="n">30+</span><h3>Arts and music</h3><p>Stage winners in dance, music and drawing.</p></div>
+</div>
+<div class="cards" style="margin-top:34px">
+<blockquote>“My daughter loves going to school every morning. The teachers truly care.”<small>Parent, Class 6</small></blockquote>
+<blockquote>“NWC gave me confidence and friends for life.”<small>Alumnus, Batch of 2019</small></blockquote>
+</div></div></section>
+
+<section id="toppers" class="top"><div class="wrap">
+<h2>Toppers and rankers</h2><p class="sub">Congratulations to our brilliant students on their board exam results.</p>
+<div class="tabs" id="tt"></div><div class="tp" id="tg"></div>
+</div></section>
+
+<section id="admit" class="adm"><div class="wrap g">
+<div>
+<span class="live"><i></i>Enquiries are open now</span>
+<div class="hd"><h2 class="big2"><span>Admissions</span><span>Open</span></h2>
+<svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><g class="rot"><text font-size="14" font-weight="800" fill="#ffc83d" textLength="480" lengthAdjust="spacing"><textPath href="#cp">ADMISSIONS OPEN • NWC SCHOOL • JOIN US • </textPath></text></g><circle cx="100" cy="100" r="54" fill="none" stroke="#ffc83d" stroke-width="2"/><text x="100" y="98" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">2027</text><text x="100" y="125" text-anchor="middle" font-size="24" font-weight="800" fill="#ffc83d">–28</text></svg></div>
+<p class="sub">Join the NWC family for the 2027–28 academic year. Pick a class to begin your pass.</p>
+<div class="pills" id="pl"><button type="button">LKG / UKG</button><button type="button">Class 1–5</button><button type="button">Class 6–10</button><button type="button">Class 11–12</button></div>
+<p class="sub" style="margin-top:22px">Send the admission pass and our team will call you within one working day to plan your campus visit.</p>
+</div>
+<div class="ticket"><div class="tk"><h3>Admission pass</h3><p>NWC School · Admit one family</p></div>
+<form id="f"><input required placeholder="Parent name" aria-label="Parent name"><input required type="tel" placeholder="Phone number" aria-label="Phone number"><select id="cls" aria-label="Class"><option>Class applying for</option><option>LKG / UKG</option><option>Class 1–5</option><option>Class 6–10</option><option>Class 11–12</option></select><input type="date" aria-label="Visit date">
+<button class="btn" type="submit">Send enquiry</button><p id="ok" role="status"></p></form></div>
+</div></section>
+
+<footer id="contact">
+<div><a href="#top" class="logo"><svg class="crest" width="40" height="48"><use href="#crest"/></svg><span><b>NWC</b><small>SCHOOL</small></span></a><p>Learning with values.</p></div>
+<div><p>Address: NWC School, 12 Main Road, Gandhi Nagar, Chennai, Tamil Nadu 600001</p><p>Phone: <a href="tel:93422189003">93422189003</a></p><p>Email: <a href="mailto:nithiyawebcreators2711@gmail.com">nithiyawebcreators2711@gmail.com</a></p></div>
+<div><p>Mon–Sat, 9:00 AM – 4:30 PM</p><p>© NWC School</p></div>
+</footer>
+<a class="wa" href="https://wa.me/93422189003" target="_blank" rel="noopener">WhatsApp us</a>
+
+<script src="script.js"></script>
+</body>
+</html>
